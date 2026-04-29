@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Noto Kufi Arabic" ,sans-serif;
+}
+body{
+    background-color: #050505;
+}
+
+.pruductCard{
+    display: flex;
+    align-items: center;
+    .product{
+    background-color: #0d0d0d;
+    border: 1px solid #262626;
+    width: 300px;
+    
+    margin: 50px auto;
+    border-radius: 20px;
+    padding: 10px;
+
+    .productImg{
+        background-color: blue;
+        height: 250px;
+        overflow: hidden;
+        position: relative;
+        border-radius: 20px;
+
+        img{
+            background-color: #050505;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .disc{
+            position: absolute;
+            left: 10px;
+            top: 10px;
+            background-color: lightcoral;
+            padding: 5px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+
+
+            .circle{
+                background-color: aliceblue;
+                width: 15px;
+                height: 15px;
+                border-radius: 50%;
+                
+            }
+        }
+        .fa-heart{
+            color: aliceblue;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 1.6rem;
+        }
+    }
+
+    .productContent{
+        color: #fff;
+        text-align: center;
+        padding: 10px;
+        p{
+            margin-top: 15px;
+            opacity: .6;
+        }
+        .productPrice{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+            font-weight: bold;
+
+            .newPrice{
+                color: yellow;
+                font-size: 20px;
+            }
+            .oldPrice{
+                opacity: .5;
+                text-decoration: line-through;
+            }
+        }
+        button{
+            border: none;
+            width: 100%;
+            padding: 10px 15px;
+            border-radius: 15px;
+            margin-top: 20px;
+            background-image: linear-gradient(to right, #1e8ffd ,#026bd1);
+            background-color: rgb(35, 102, 245);
+        }
+    }
+    }
+}
